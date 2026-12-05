@@ -49,7 +49,8 @@ crime_public_safety_analysis/
 │   ├── visualizer.py                    # Matplotlib / Seaborn charts
 │   └── main.py                          # Entry point
 ├── tests/
-│   └── test_preprocessor.py             # pytest unit tests
+│   ├── test_preprocessor.py             # pytest unit tests (preprocessing)
+│   └── test_analyzer_loader.py          # pytest unit tests (loader + analyzer)
 ├── notebooks/
 │   └── crime_analysis_demo.ipynb        # Interactive demonstration
 ├── output/                              # Generated after running the app
@@ -60,6 +61,7 @@ crime_public_safety_analysis/
 │   ├── state_comparison.png
 │   └── crime_heatmap.png
 ├── docs/                                # Design document / report
+├── pytest.ini
 ├── requirements.txt
 └── README.md
 ```
@@ -69,8 +71,8 @@ crime_public_safety_analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd crime_public_safety_analysis
+git clone https://github.com/amanjee683/crime-public-safety-analysis.git
+cd crime-public-safety-analysis
 ```
 
 ### 2. Create and activate a virtual environment
@@ -115,14 +117,16 @@ This will:
 ## Running the Unit Tests
 
 ```bash
-pytest tests/ -v
+pytest -v
 ```
 
-Expected output includes multiple passed tests covering:
+Expected result: **17 tests passed**, covering:
 - Missing-value detection and imputation
 - Duplicate removal
 - Data-type coercion
 - Full pipeline on clean and dirty data
+- Dataset loading (valid file, missing file, unsupported format)
+- Summary statistics, frequency distributions and invalid-column errors
 
 ## Jupyter Notebook
 
@@ -154,8 +158,11 @@ The notebook walks through loading, cleaning, analysis, visualisation and interp
 
 ## Author / Student Information
 
+- Name: Aman
+- Roll No: 4
 - Topic: Crime and Public Safety Data Analysis
-- Assignment: Software Development Life Cycle and System Design + Modular Python Implementation
+- Assignment: Software Development for Data Science (Crime and Public Safety)
+- GitHub: https://github.com/amanjee683/crime-public-safety-analysis
 
 ## Licence
 
