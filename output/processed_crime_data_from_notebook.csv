@@ -1,0 +1,1051 @@
+Year,State,Crime_Type,Cases_Reported,Victims,Crime_Rate_per_100k,Source
+2018,Karnataka,Theft,9793.0,10737.0,13.99,Simulated based on NCRB patterns
+2018,Karnataka,Burglary,2663.0,2560.0,3.8,Simulated based on NCRB patterns
+2018,Karnataka,Robbery,589.0,580.0,0.84,Simulated based on NCRB patterns
+2018,Karnataka,Assault,2224.0,2304.0,3.18,Simulated based on NCRB patterns
+2018,Karnataka,Murder,157.0,163.0,0.22,Simulated based on NCRB patterns
+2018,Karnataka,Crime Against Women,1643.0,1755.0,2.35,Simulated based on NCRB patterns
+2018,Karnataka,Kidnapping,854.0,928.0,1.22,Simulated based on NCRB patterns
+2018,Karnataka,Cyber Crime,1540.0,1473.0,2.2,Simulated based on NCRB patterns
+2018,Karnataka,Cheating,3456.0,3661.0,4.94,Simulated based on NCRB patterns
+2018,Karnataka,Riots,244.0,277.0,0.35,Simulated based on NCRB patterns
+2018,Maharashtra,Theft,14168.0,14560.0,11.33,Simulated based on NCRB patterns
+2018,Maharashtra,Burglary,4311.0,4337.0,3.45,Simulated based on NCRB patterns
+2018,Maharashtra,Robbery,978.0,930.0,0.78,Simulated based on NCRB patterns
+2018,Maharashtra,Assault,3515.0,3881.0,2.81,Simulated based on NCRB patterns
+2018,Maharashtra,Murder,338.0,343.0,0.27,Simulated based on NCRB patterns
+2018,Maharashtra,Crime Against Women,4496.0,4927.0,3.6,Simulated based on NCRB patterns
+2018,Maharashtra,Kidnapping,1701.0,1874.0,1.36,Simulated based on NCRB patterns
+2018,Maharashtra,Cyber Crime,2458.0,2592.0,1.97,Simulated based on NCRB patterns
+2018,Maharashtra,Cheating,5465.0,5535.0,4.37,Simulated based on NCRB patterns
+2018,Maharashtra,Riots,690.0,712.0,0.55,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Theft,15983.0,18155.0,6.95,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Burglary,5186.0,5760.0,2.25,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Robbery,1214.0,1208.0,0.53,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Assault,3812.0,3626.0,1.66,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Murder,380.0,432.0,0.17,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Crime Against Women,4398.0,4497.0,1.91,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Kidnapping,1548.0,1558.0,0.67,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Cyber Crime,3290.0,3159.0,1.43,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Cheating,6573.0,7540.0,2.86,Simulated based on NCRB patterns
+2018,Uttar Pradesh,Riots,763.0,761.0,0.33,Simulated based on NCRB patterns
+2018,Tamil Nadu,Theft,10773.0,10428.0,14.36,Simulated based on NCRB patterns
+2018,Tamil Nadu,Burglary,4369.0,4186.0,5.83,Simulated based on NCRB patterns
+2018,Tamil Nadu,Robbery,487.0,525.0,0.65,Simulated based on NCRB patterns
+2018,Tamil Nadu,Assault,2190.0,2490.0,2.92,Simulated based on NCRB patterns
+2018,Tamil Nadu,Murder,252.0,280.0,0.34,Simulated based on NCRB patterns
+2018,Tamil Nadu,Crime Against Women,1963.0,1901.0,2.62,Simulated based on NCRB patterns
+2018,Tamil Nadu,Kidnapping,801.0,877.0,1.07,Simulated based on NCRB patterns
+2018,Tamil Nadu,Cyber Crime,1304.0,1406.0,1.74,Simulated based on NCRB patterns
+2018,Tamil Nadu,Cheating,3819.0,3631.0,5.09,Simulated based on NCRB patterns
+2018,Tamil Nadu,Riots,408.0,440.0,0.54,Simulated based on NCRB patterns
+2018,Gujarat,Theft,11117.0,12005.0,15.88,Simulated based on NCRB patterns
+2018,Gujarat,Burglary,2237.0,2167.0,3.2,Simulated based on NCRB patterns
+2018,Gujarat,Robbery,648.0,731.0,0.93,Simulated based on NCRB patterns
+2018,Gujarat,Assault,2133.0,2272.0,3.05,Simulated based on NCRB patterns
+2018,Gujarat,Murder,149.0,169.0,0.21,Simulated based on NCRB patterns
+2018,Gujarat,Crime Against Women,2685.0,2559.0,3.84,Simulated based on NCRB patterns
+2018,Gujarat,Kidnapping,799.0,895.0,1.14,Simulated based on NCRB patterns
+2018,Gujarat,Cyber Crime,1081.0,1229.0,1.54,Simulated based on NCRB patterns
+2018,Gujarat,Cheating,3343.0,3762.0,4.78,Simulated based on NCRB patterns
+2018,Gujarat,Riots,325.0,332.0,0.46,Simulated based on NCRB patterns
+2018,Rajasthan,Theft,10630.0,11795.0,13.29,Simulated based on NCRB patterns
+2018,Rajasthan,Burglary,5407.0,6099.0,6.76,Simulated based on NCRB patterns
+2018,Rajasthan,Robbery,647.0,674.0,0.81,Simulated based on NCRB patterns
+2018,Rajasthan,Assault,2196.0,2099.0,2.75,Simulated based on NCRB patterns
+2018,Rajasthan,Murder,218.0,240.0,0.27,Simulated based on NCRB patterns
+2018,Rajasthan,Crime Against Women,2047.0,1965.0,2.56,Simulated based on NCRB patterns
+2018,Rajasthan,Kidnapping,624.0,692.0,0.78,Simulated based on NCRB patterns
+2018,Rajasthan,Cyber Crime,1869.0,1785.0,2.34,Simulated based on NCRB patterns
+2018,Rajasthan,Cheating,2699.0,2648.0,3.37,Simulated based on NCRB patterns
+2018,Rajasthan,Riots,446.0,482.0,0.56,Simulated based on NCRB patterns
+2018,West Bengal,Theft,15444.0,15967.0,15.44,Simulated based on NCRB patterns
+2018,West Bengal,Burglary,4145.0,3949.0,4.14,Simulated based on NCRB patterns
+2018,West Bengal,Robbery,906.0,946.0,0.91,Simulated based on NCRB patterns
+2018,West Bengal,Assault,2868.0,2823.0,2.87,Simulated based on NCRB patterns
+2018,West Bengal,Murder,232.0,237.0,0.23,Simulated based on NCRB patterns
+2018,West Bengal,Crime Against Women,3151.0,3408.0,3.15,Simulated based on NCRB patterns
+2018,West Bengal,Kidnapping,1275.0,1451.0,1.27,Simulated based on NCRB patterns
+2018,West Bengal,Cyber Crime,1955.0,2036.0,1.96,Simulated based on NCRB patterns
+2018,West Bengal,Cheating,4410.0,4252.0,4.41,Simulated based on NCRB patterns
+2018,West Bengal,Riots,497.0,553.0,0.5,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Theft,12199.0,13382.0,14.35,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Burglary,3442.0,3786.0,4.05,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Robbery,971.0,988.0,1.14,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Assault,2073.0,2280.0,2.44,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Murder,292.0,296.0,2.5,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Crime Against Women,2871.0,3247.0,3.38,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Kidnapping,1191.0,1281.0,1.4,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Cyber Crime,2173.0,2356.0,2.56,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Cheating,3890.0,3740.0,4.58,Simulated based on NCRB patterns
+2018,Madhya Pradesh,Riots,430.0,438.0,0.51,Simulated based on NCRB patterns
+2018,Kerala,Theft,3955.0,3823.0,11.3,Simulated based on NCRB patterns
+2018,Kerala,Burglary,1902.0,2075.0,5.43,Simulated based on NCRB patterns
+2018,Kerala,Robbery,202.0,224.0,0.58,Simulated based on NCRB patterns
+2018,Kerala,Assault,626.0,641.0,1.79,Simulated based on NCRB patterns
+2018,Kerala,Murder,164.0,1717.0,0.47,Simulated based on NCRB patterns
+2018,Kerala,Crime Against Women,1452.0,1395.0,4.15,Simulated based on NCRB patterns
+2018,Kerala,Kidnapping,746.0,852.0,2.13,Simulated based on NCRB patterns
+2018,Kerala,Cyber Crime,1624.0,1717.0,4.64,Simulated based on NCRB patterns
+2018,Kerala,Cheating,2268.0,2188.0,6.48,Simulated based on NCRB patterns
+2018,Kerala,Riots,281.0,302.0,0.8,Simulated based on NCRB patterns
+2018,Delhi,Theft,8944.0,8578.0,44.72,Simulated based on NCRB patterns
+2018,Delhi,Burglary,2364.0,2461.0,11.82,Simulated based on NCRB patterns
+2018,Delhi,Robbery,221.0,235.0,1.1,Simulated based on NCRB patterns
+2018,Delhi,Assault,1383.0,1506.0,6.92,Simulated based on NCRB patterns
+2018,Delhi,Murder,121.0,136.0,0.6,Simulated based on NCRB patterns
+2018,Delhi,Crime Against Women,2250.0,2413.0,11.25,Simulated based on NCRB patterns
+2018,Delhi,Kidnapping,1075.0,1233.0,5.38,Simulated based on NCRB patterns
+2018,Delhi,Cyber Crime,1174.0,1343.0,5.87,Simulated based on NCRB patterns
+2018,Delhi,Cheating,1504.0,1445.0,7.52,Simulated based on NCRB patterns
+2018,Delhi,Riots,300.0,344.0,1.5,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Theft,7099.0,7383.0,12.91,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Burglary,2889.0,2876.0,5.25,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Robbery,649.0,684.0,1.18,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Assault,1463.0,1551.0,2.66,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Murder,209.0,227.0,2.5,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Crime Against Women,2952.0,3011.0,5.37,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Kidnapping,839.0,883.0,1.53,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Cyber Crime,1769.0,1985.0,3.22,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Cheating,1722.0,1794.0,3.13,Simulated based on NCRB patterns
+2018,Andhra Pradesh,Riots,394.0,424.0,0.72,Simulated based on NCRB patterns
+2018,Telangana,Theft,7933.0,7824.0,19.83,Simulated based on NCRB patterns
+2018,Telangana,Burglary,1662.0,1800.0,4.16,Simulated based on NCRB patterns
+2018,Telangana,Robbery,460.0,453.0,1.15,Simulated based on NCRB patterns
+2018,Telangana,Assault,1263.0,1251.0,3.16,Simulated based on NCRB patterns
+2018,Telangana,Murder,130.0,146.0,0.32,Simulated based on NCRB patterns
+2018,Telangana,Crime Against Women,2097.0,2330.0,5.24,Simulated based on NCRB patterns
+2018,Telangana,Kidnapping,748.0,803.0,1.87,Simulated based on NCRB patterns
+2018,Telangana,Cyber Crime,486.0,465.0,1.22,Simulated based on NCRB patterns
+2018,Telangana,Cheating,5009.0,4865.0,12.52,Simulated based on NCRB patterns
+2018,Telangana,Riots,471.0,472.0,1.18,Simulated based on NCRB patterns
+2018,Bihar,Theft,10706.0,10427.0,8.56,Simulated based on NCRB patterns
+2018,Bihar,Burglary,3074.0,3405.0,2.46,Simulated based on NCRB patterns
+2018,Bihar,Robbery,1128.0,1168.0,0.9,Simulated based on NCRB patterns
+2018,Bihar,Assault,2942.0,3174.0,2.35,Simulated based on NCRB patterns
+2018,Bihar,Murder,207.0,200.0,0.17,Simulated based on NCRB patterns
+2018,Bihar,Crime Against Women,3609.0,3563.0,2.89,Simulated based on NCRB patterns
+2018,Bihar,Kidnapping,1360.0,1403.0,1.09,Simulated based on NCRB patterns
+2018,Bihar,Cyber Crime,1938.0,2216.0,1.55,Simulated based on NCRB patterns
+2018,Bihar,Cheating,4875.0,5537.0,3.9,Simulated based on NCRB patterns
+2018,Bihar,Riots,502.0,554.0,0.4,Simulated based on NCRB patterns
+2018,Odisha,Theft,3144.0,3059.0,6.99,Simulated based on NCRB patterns
+2018,Odisha,Burglary,2030.0,1991.0,4.51,Simulated based on NCRB patterns
+2018,Odisha,Robbery,350.0,336.0,0.78,Simulated based on NCRB patterns
+2018,Odisha,Assault,1266.0,1267.0,2.81,Simulated based on NCRB patterns
+2018,Odisha,Murder,50.0,50.0,0.11,Simulated based on NCRB patterns
+2018,Odisha,Crime Against Women,1321.0,1287.0,2.94,Simulated based on NCRB patterns
+2018,Odisha,Kidnapping,739.0,786.0,1.64,Simulated based on NCRB patterns
+2018,Odisha,Cyber Crime,1141.0,1129.0,2.54,Simulated based on NCRB patterns
+2018,Odisha,Cheating,2617.0,2673.0,5.82,Simulated based on NCRB patterns
+2018,Odisha,Riots,527.0,546.0,1.17,Simulated based on NCRB patterns
+2018,Punjab,Theft,5636.0,5615.0,18.79,Simulated based on NCRB patterns
+2018,Punjab,Burglary,2797.0,3164.0,9.32,Simulated based on NCRB patterns
+2018,Punjab,Robbery,198.0,193.0,0.66,Simulated based on NCRB patterns
+2018,Punjab,Assault,1774.0,2002.0,5.91,Simulated based on NCRB patterns
+2018,Punjab,Murder,163.0,155.0,0.54,Simulated based on NCRB patterns
+2018,Punjab,Crime Against Women,1069.0,1088.0,3.56,Simulated based on NCRB patterns
+2018,Punjab,Kidnapping,569.0,631.0,1.9,Simulated based on NCRB patterns
+2018,Punjab,Cyber Crime,682.0,746.0,2.27,Simulated based on NCRB patterns
+2018,Punjab,Cheating,1519.0,1498.0,5.06,Simulated based on NCRB patterns
+2018,Punjab,Riots,155.0,161.0,0.52,Simulated based on NCRB patterns
+2019,Karnataka,Theft,13691.0,13056.0,19.56,Simulated based on NCRB patterns
+2019,Karnataka,Burglary,2830.0,3082.0,4.04,Simulated based on NCRB patterns
+2019,Karnataka,Robbery,942.0,974.0,1.35,Simulated based on NCRB patterns
+2019,Karnataka,Assault,2585.0,2688.0,3.69,Simulated based on NCRB patterns
+2019,Karnataka,Murder,200.0,213.0,0.29,Simulated based on NCRB patterns
+2019,Karnataka,Crime Against Women,1627.5,3355.0,4.32,Simulated based on NCRB patterns
+2019,Karnataka,Kidnapping,1175.0,1197.0,1.68,Simulated based on NCRB patterns
+2019,Karnataka,Cyber Crime,1677.0,1668.0,2.4,Simulated based on NCRB patterns
+2019,Karnataka,Cheating,1277.0,1446.0,1.82,Simulated based on NCRB patterns
+2019,Karnataka,Riots,434.0,413.0,0.62,Simulated based on NCRB patterns
+2019,Maharashtra,Theft,13862.0,13405.0,11.09,Simulated based on NCRB patterns
+2019,Maharashtra,Burglary,3808.0,3668.0,3.05,Simulated based on NCRB patterns
+2019,Maharashtra,Robbery,993.0,950.0,0.79,Simulated based on NCRB patterns
+2019,Maharashtra,Assault,2993.0,3307.0,2.39,Simulated based on NCRB patterns
+2019,Maharashtra,Murder,380.0,372.0,0.3,Simulated based on NCRB patterns
+2019,Maharashtra,Crime Against Women,2819.0,2888.0,2.26,Simulated based on NCRB patterns
+2019,Maharashtra,Kidnapping,1830.0,1748.0,1.46,Simulated based on NCRB patterns
+2019,Maharashtra,Cyber Crime,3176.0,3029.0,2.54,Simulated based on NCRB patterns
+2019,Maharashtra,Cheating,4483.0,4348.0,3.59,Simulated based on NCRB patterns
+2019,Maharashtra,Riots,791.0,882.0,0.63,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Theft,18786.0,17895.0,8.17,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Burglary,5306.0,5233.0,2.31,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Robbery,1241.0,1243.0,0.54,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Assault,4432.0,4763.0,1.93,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Murder,405.0,446.0,0.18,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Crime Against Women,4786.0,5402.0,2.08,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Kidnapping,2049.0,2206.0,0.89,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Cyber Crime,2658.0,3048.0,1.16,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Cheating,6746.0,6778.0,2.93,Simulated based on NCRB patterns
+2019,Uttar Pradesh,Riots,1627.5,775.0,0.34,Simulated based on NCRB patterns
+2019,Tamil Nadu,Theft,10112.0,10820.0,13.48,Simulated based on NCRB patterns
+2019,Tamil Nadu,Burglary,3614.0,3735.0,4.82,Simulated based on NCRB patterns
+2019,Tamil Nadu,Robbery,797.0,770.0,1.06,Simulated based on NCRB patterns
+2019,Tamil Nadu,Assault,1833.0,1847.0,2.44,Simulated based on NCRB patterns
+2019,Tamil Nadu,Murder,173.0,187.0,0.23,Simulated based on NCRB patterns
+2019,Tamil Nadu,Crime Against Women,4087.0,3908.0,5.45,Simulated based on NCRB patterns
+2019,Tamil Nadu,Kidnapping,1656.0,1683.0,2.21,Simulated based on NCRB patterns
+2019,Tamil Nadu,Cyber Crime,1763.0,1931.0,2.35,Simulated based on NCRB patterns
+2019,Tamil Nadu,Cheating,4130.0,4583.0,5.51,Simulated based on NCRB patterns
+2019,Tamil Nadu,Riots,423.0,432.0,0.56,Simulated based on NCRB patterns
+2019,Gujarat,Theft,8651.0,8538.0,12.36,Simulated based on NCRB patterns
+2019,Gujarat,Burglary,3137.0,3486.0,4.48,Simulated based on NCRB patterns
+2019,Gujarat,Robbery,649.0,645.0,0.93,Simulated based on NCRB patterns
+2019,Gujarat,Assault,1232.0,1344.0,1.76,Simulated based on NCRB patterns
+2019,Gujarat,Murder,149.0,169.0,0.21,Simulated based on NCRB patterns
+2019,Gujarat,Crime Against Women,2999.0,3366.0,4.28,Simulated based on NCRB patterns
+2019,Gujarat,Kidnapping,1011.0,1006.0,1.44,Simulated based on NCRB patterns
+2019,Gujarat,Cyber Crime,1476.0,1502.0,2.11,Simulated based on NCRB patterns
+2019,Gujarat,Cheating,4385.0,4445.0,6.26,Simulated based on NCRB patterns
+2019,Gujarat,Riots,1627.5,457.0,0.66,Simulated based on NCRB patterns
+2019,Rajasthan,Theft,9764.0,11109.0,12.21,Simulated based on NCRB patterns
+2019,Rajasthan,Burglary,3665.0,4044.0,4.58,Simulated based on NCRB patterns
+2019,Rajasthan,Robbery,653.0,675.0,0.82,Simulated based on NCRB patterns
+2019,Rajasthan,Assault,2814.0,2872.0,3.52,Simulated based on NCRB patterns
+2019,Rajasthan,Murder,214.0,219.0,0.27,Simulated based on NCRB patterns
+2019,Rajasthan,Crime Against Women,2768.0,3064.0,3.46,Simulated based on NCRB patterns
+2019,Rajasthan,Kidnapping,1068.0,1145.0,1.33,Simulated based on NCRB patterns
+2019,Rajasthan,Cyber Crime,2053.0,2337.0,2.57,Simulated based on NCRB patterns
+2019,Rajasthan,Cheating,3121.0,3102.0,3.9,Simulated based on NCRB patterns
+2019,Rajasthan,Riots,426.0,409.0,0.53,Simulated based on NCRB patterns
+2019,West Bengal,Theft,14041.0,15293.0,14.04,Simulated based on NCRB patterns
+2019,West Bengal,Burglary,3143.0,3126.0,3.14,Simulated based on NCRB patterns
+2019,West Bengal,Robbery,748.0,843.0,0.75,Simulated based on NCRB patterns
+2019,West Bengal,Assault,2345.0,2535.0,2.35,Simulated based on NCRB patterns
+2019,West Bengal,Murder,189.0,206.0,0.19,Simulated based on NCRB patterns
+2019,West Bengal,Crime Against Women,2677.0,2908.0,2.68,Simulated based on NCRB patterns
+2019,West Bengal,Kidnapping,1828.0,2038.0,1.83,Simulated based on NCRB patterns
+2019,West Bengal,Cyber Crime,1900.0,1906.0,1.9,Simulated based on NCRB patterns
+2019,West Bengal,Cheating,4815.0,5245.0,4.81,Simulated based on NCRB patterns
+2019,West Bengal,Riots,610.0,598.0,0.61,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Theft,10065.0,10236.0,11.84,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Burglary,3341.0,1717.0,3.93,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Robbery,808.0,869.0,0.95,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Assault,2360.0,2610.0,2.78,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Murder,229.0,246.0,0.27,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Crime Against Women,3013.0,3276.0,3.54,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Kidnapping,1199.0,1221.0,1.41,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Cyber Crime,1687.0,1931.0,1.98,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Cheating,5074.0,5513.0,5.97,Simulated based on NCRB patterns
+2019,Madhya Pradesh,Riots,513.0,531.0,0.6,Simulated based on NCRB patterns
+2019,Kerala,Theft,3557.0,3437.0,10.16,Simulated based on NCRB patterns
+2019,Kerala,Burglary,2192.0,2499.0,6.26,Simulated based on NCRB patterns
+2019,Kerala,Robbery,696.0,716.0,1.99,Simulated based on NCRB patterns
+2019,Kerala,Assault,778.0,878.0,2.22,Simulated based on NCRB patterns
+2019,Kerala,Murder,69.0,77.0,0.2,Simulated based on NCRB patterns
+2019,Kerala,Crime Against Women,2334.0,2622.0,6.67,Simulated based on NCRB patterns
+2019,Kerala,Kidnapping,774.0,755.0,2.21,Simulated based on NCRB patterns
+2019,Kerala,Cyber Crime,1548.0,1717.0,4.42,Simulated based on NCRB patterns
+2019,Kerala,Cheating,1592.0,1576.0,4.55,Simulated based on NCRB patterns
+2019,Kerala,Riots,460.0,461.0,1.31,Simulated based on NCRB patterns
+2019,Delhi,Theft,6295.0,6735.0,31.47,Simulated based on NCRB patterns
+2019,Delhi,Burglary,735.0,812.0,3.67,Simulated based on NCRB patterns
+2019,Delhi,Robbery,539.0,578.0,2.5,Simulated based on NCRB patterns
+2019,Delhi,Assault,1098.0,1114.0,5.49,Simulated based on NCRB patterns
+2019,Delhi,Murder,116.0,123.0,0.58,Simulated based on NCRB patterns
+2019,Delhi,Crime Against Women,1825.0,1794.0,9.12,Simulated based on NCRB patterns
+2019,Delhi,Kidnapping,823.0,898.0,4.11,Simulated based on NCRB patterns
+2019,Delhi,Cyber Crime,1107.0,1126.0,5.53,Simulated based on NCRB patterns
+2019,Delhi,Cheating,3688.0,3837.0,18.44,Simulated based on NCRB patterns
+2019,Delhi,Riots,379.0,366.0,1.9,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Theft,7359.0,8427.0,13.38,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Burglary,2765.0,2991.0,5.03,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Robbery,605.0,598.0,1.1,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Assault,1854.0,1856.0,3.37,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Murder,158.0,161.0,0.29,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Crime Against Women,3065.0,3443.0,5.57,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Kidnapping,1142.0,1290.0,2.08,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Cyber Crime,1485.0,1681.0,2.7,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Cheating,2530.0,2765.0,4.6,Simulated based on NCRB patterns
+2019,Andhra Pradesh,Riots,439.0,502.0,0.8,Simulated based on NCRB patterns
+2019,Telangana,Theft,8287.0,8610.0,20.72,Simulated based on NCRB patterns
+2019,Telangana,Burglary,2018.0,1983.0,5.04,Simulated based on NCRB patterns
+2019,Telangana,Robbery,345.0,381.0,0.86,Simulated based on NCRB patterns
+2019,Telangana,Assault,2142.0,2136.0,5.36,Simulated based on NCRB patterns
+2019,Telangana,Murder,206.0,213.0,0.52,Simulated based on NCRB patterns
+2019,Telangana,Crime Against Women,1708.0,1679.0,4.27,Simulated based on NCRB patterns
+2019,Telangana,Kidnapping,737.0,824.0,1.84,Simulated based on NCRB patterns
+2019,Telangana,Cyber Crime,2128.0,2109.0,5.32,Simulated based on NCRB patterns
+2019,Telangana,Cheating,3245.0,3108.0,8.11,Simulated based on NCRB patterns
+2019,Telangana,Riots,365.0,369.0,0.91,Simulated based on NCRB patterns
+2019,Bihar,Theft,13832.0,14398.0,11.07,Simulated based on NCRB patterns
+2019,Bihar,Burglary,1627.5,3878.0,3.17,Simulated based on NCRB patterns
+2019,Bihar,Robbery,991.0,1133.0,0.79,Simulated based on NCRB patterns
+2019,Bihar,Assault,2225.0,2500.0,1.78,Simulated based on NCRB patterns
+2019,Bihar,Murder,276.0,289.0,0.22,Simulated based on NCRB patterns
+2019,Bihar,Crime Against Women,3500.0,3346.0,2.8,Simulated based on NCRB patterns
+2019,Bihar,Kidnapping,1493.0,1535.0,1.19,Simulated based on NCRB patterns
+2019,Bihar,Cyber Crime,1821.0,2093.0,1.46,Simulated based on NCRB patterns
+2019,Bihar,Cheating,4741.0,5041.0,3.79,Simulated based on NCRB patterns
+2019,Bihar,Riots,642.0,651.0,0.51,Simulated based on NCRB patterns
+2019,Odisha,Theft,5804.0,6463.0,2.5,Simulated based on NCRB patterns
+2019,Odisha,Burglary,2859.0,2901.0,6.35,Simulated based on NCRB patterns
+2019,Odisha,Robbery,331.0,330.0,0.74,Simulated based on NCRB patterns
+2019,Odisha,Assault,470.0,503.0,1.04,Simulated based on NCRB patterns
+2019,Odisha,Murder,188.0,198.0,0.42,Simulated based on NCRB patterns
+2019,Odisha,Crime Against Women,1581.0,1622.0,3.51,Simulated based on NCRB patterns
+2019,Odisha,Kidnapping,1031.0,1147.0,2.29,Simulated based on NCRB patterns
+2019,Odisha,Cyber Crime,1627.5,1395.0,3.14,Simulated based on NCRB patterns
+2019,Odisha,Cheating,2478.0,2383.0,5.51,Simulated based on NCRB patterns
+2019,Odisha,Riots,313.0,327.0,0.7,Simulated based on NCRB patterns
+2019,Punjab,Theft,5959.0,6032.0,19.86,Simulated based on NCRB patterns
+2019,Punjab,Burglary,2620.0,2705.0,8.73,Simulated based on NCRB patterns
+2019,Punjab,Robbery,435.0,474.0,1.45,Simulated based on NCRB patterns
+2019,Punjab,Assault,659.0,752.0,2.2,Simulated based on NCRB patterns
+2019,Punjab,Murder,131.0,149.0,0.44,Simulated based on NCRB patterns
+2019,Punjab,Crime Against Women,1303.0,1297.0,4.34,Simulated based on NCRB patterns
+2019,Punjab,Kidnapping,350.0,387.0,1.17,Simulated based on NCRB patterns
+2019,Punjab,Cyber Crime,790.0,855.0,2.63,Simulated based on NCRB patterns
+2019,Punjab,Cheating,1209.0,1326.0,4.03,Simulated based on NCRB patterns
+2019,Punjab,Riots,310.0,295.0,1.03,Simulated based on NCRB patterns
+2020,Karnataka,Theft,7685.0,8214.0,10.98,Simulated based on NCRB patterns
+2020,Karnataka,Burglary,1893.0,2061.0,2.7,Simulated based on NCRB patterns
+2020,Karnataka,Robbery,745.0,748.0,1.06,Simulated based on NCRB patterns
+2020,Karnataka,Assault,2712.0,2680.0,3.87,Simulated based on NCRB patterns
+2020,Karnataka,Murder,199.0,191.0,0.28,Simulated based on NCRB patterns
+2020,Karnataka,Crime Against Women,1996.0,2247.0,2.85,Simulated based on NCRB patterns
+2020,Karnataka,Kidnapping,1266.0,1454.0,1.81,Simulated based on NCRB patterns
+2020,Karnataka,Cyber Crime,1196.0,1247.0,1.71,Simulated based on NCRB patterns
+2020,Karnataka,Cheating,3704.0,3667.0,5.29,Simulated based on NCRB patterns
+2020,Karnataka,Riots,347.0,382.0,0.5,Simulated based on NCRB patterns
+2020,Maharashtra,Theft,12215.0,14028.0,9.77,Simulated based on NCRB patterns
+2020,Maharashtra,Burglary,4302.0,4535.0,3.44,Simulated based on NCRB patterns
+2020,Maharashtra,Robbery,1100.0,1217.0,0.88,Simulated based on NCRB patterns
+2020,Maharashtra,Assault,3171.0,3179.0,2.54,Simulated based on NCRB patterns
+2020,Maharashtra,Murder,241.0,248.0,0.19,Simulated based on NCRB patterns
+2020,Maharashtra,Crime Against Women,4239.0,4806.0,3.39,Simulated based on NCRB patterns
+2020,Maharashtra,Kidnapping,1638.0,1680.0,1.31,Simulated based on NCRB patterns
+2020,Maharashtra,Cyber Crime,2662.0,2949.0,2.13,Simulated based on NCRB patterns
+2020,Maharashtra,Cheating,5802.0,5913.0,4.64,Simulated based on NCRB patterns
+2020,Maharashtra,Riots,630.0,615.0,0.5,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Theft,20380.0,20073.0,8.86,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Burglary,5848.0,5985.0,2.54,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Robbery,1328.0,1518.0,0.58,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Assault,4198.0,4357.0,1.83,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Murder,464.0,454.0,0.2,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Crime Against Women,5510.0,5298.0,2.4,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Kidnapping,1841.0,2003.0,0.8,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Cyber Crime,3186.0,3545.0,1.39,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Cheating,4684.0,4572.0,2.04,Simulated based on NCRB patterns
+2020,Uttar Pradesh,Riots,973.0,995.0,0.42,Simulated based on NCRB patterns
+2020,Tamil Nadu,Theft,8446.0,8056.0,11.26,Simulated based on NCRB patterns
+2020,Tamil Nadu,Burglary,1380.0,1717.0,1.84,Simulated based on NCRB patterns
+2020,Tamil Nadu,Robbery,717.0,696.0,0.96,Simulated based on NCRB patterns
+2020,Tamil Nadu,Assault,2420.0,2346.0,3.23,Simulated based on NCRB patterns
+2020,Tamil Nadu,Murder,208.0,213.0,0.28,Simulated based on NCRB patterns
+2020,Tamil Nadu,Crime Against Women,3581.0,4040.0,4.77,Simulated based on NCRB patterns
+2020,Tamil Nadu,Kidnapping,943.0,943.0,1.26,Simulated based on NCRB patterns
+2020,Tamil Nadu,Cyber Crime,2484.0,2589.0,3.31,Simulated based on NCRB patterns
+2020,Tamil Nadu,Cheating,4576.0,4408.0,6.1,Simulated based on NCRB patterns
+2020,Tamil Nadu,Riots,636.0,669.0,0.85,Simulated based on NCRB patterns
+2020,Gujarat,Theft,1627.5,7780.0,11.53,Simulated based on NCRB patterns
+2020,Gujarat,Burglary,2865.0,2924.0,4.09,Simulated based on NCRB patterns
+2020,Gujarat,Robbery,502.0,494.0,0.72,Simulated based on NCRB patterns
+2020,Gujarat,Assault,1627.5,2227.0,3.17,Simulated based on NCRB patterns
+2020,Gujarat,Murder,242.0,260.0,0.35,Simulated based on NCRB patterns
+2020,Gujarat,Crime Against Women,2003.0,2149.0,2.86,Simulated based on NCRB patterns
+2020,Gujarat,Kidnapping,845.0,968.0,1.21,Simulated based on NCRB patterns
+2020,Gujarat,Cyber Crime,1997.0,2221.0,2.85,Simulated based on NCRB patterns
+2020,Gujarat,Cheating,2516.0,2611.0,3.59,Simulated based on NCRB patterns
+2020,Gujarat,Riots,243.0,236.0,0.35,Simulated based on NCRB patterns
+2020,Rajasthan,Theft,11320.0,12704.0,14.15,Simulated based on NCRB patterns
+2020,Rajasthan,Burglary,2635.0,2901.0,3.29,Simulated based on NCRB patterns
+2020,Rajasthan,Robbery,819.0,807.0,1.02,Simulated based on NCRB patterns
+2020,Rajasthan,Assault,2688.0,2576.0,3.36,Simulated based on NCRB patterns
+2020,Rajasthan,Murder,192.0,201.0,0.24,Simulated based on NCRB patterns
+2020,Rajasthan,Crime Against Women,2962.0,3163.0,3.7,Simulated based on NCRB patterns
+2020,Rajasthan,Kidnapping,1249.0,1345.0,1.56,Simulated based on NCRB patterns
+2020,Rajasthan,Cyber Crime,1942.0,1848.0,2.43,Simulated based on NCRB patterns
+2020,Rajasthan,Cheating,3443.0,3821.0,4.3,Simulated based on NCRB patterns
+2020,Rajasthan,Riots,394.0,422.0,0.49,Simulated based on NCRB patterns
+2020,West Bengal,Theft,10931.0,12048.0,10.93,Simulated based on NCRB patterns
+2020,West Bengal,Burglary,3509.0,4005.0,3.51,Simulated based on NCRB patterns
+2020,West Bengal,Robbery,948.0,1089.0,0.95,Simulated based on NCRB patterns
+2020,West Bengal,Assault,2352.0,2651.0,2.35,Simulated based on NCRB patterns
+2020,West Bengal,Murder,183.0,202.0,0.18,Simulated based on NCRB patterns
+2020,West Bengal,Crime Against Women,3774.0,4070.0,3.77,Simulated based on NCRB patterns
+2020,West Bengal,Kidnapping,1723.0,1869.0,1.72,Simulated based on NCRB patterns
+2020,West Bengal,Cyber Crime,2553.0,2679.0,2.55,Simulated based on NCRB patterns
+2020,West Bengal,Cheating,4722.0,5230.0,4.72,Simulated based on NCRB patterns
+2020,West Bengal,Riots,655.0,665.0,0.66,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Theft,13426.0,15435.0,15.8,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Burglary,3644.0,3925.0,4.29,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Robbery,724.0,770.0,0.85,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Assault,1627.5,2876.0,3.33,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Murder,240.0,242.0,0.28,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Crime Against Women,1887.0,2122.0,2.22,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Kidnapping,906.0,884.0,1.07,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Cyber Crime,872.0,904.0,1.03,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Cheating,3151.0,3466.0,3.71,Simulated based on NCRB patterns
+2020,Madhya Pradesh,Riots,550.0,528.0,0.65,Simulated based on NCRB patterns
+2020,Kerala,Theft,5147.0,5169.0,14.71,Simulated based on NCRB patterns
+2020,Kerala,Burglary,1979.0,1905.0,5.65,Simulated based on NCRB patterns
+2020,Kerala,Robbery,56.0,57.0,0.16,Simulated based on NCRB patterns
+2020,Kerala,Assault,1657.0,1893.0,4.73,Simulated based on NCRB patterns
+2020,Kerala,Murder,55.0,60.0,0.16,Simulated based on NCRB patterns
+2020,Kerala,Crime Against Women,1249.0,1236.0,3.57,Simulated based on NCRB patterns
+2020,Kerala,Kidnapping,266.0,258.0,0.76,Simulated based on NCRB patterns
+2020,Kerala,Cyber Crime,1486.0,1664.0,4.25,Simulated based on NCRB patterns
+2020,Kerala,Cheating,2421.0,2332.0,6.92,Simulated based on NCRB patterns
+2020,Kerala,Riots,349.0,363.0,1.0,Simulated based on NCRB patterns
+2020,Delhi,Theft,8073.0,8415.0,40.37,Simulated based on NCRB patterns
+2020,Delhi,Burglary,2814.0,2708.0,14.07,Simulated based on NCRB patterns
+2020,Delhi,Robbery,443.0,435.0,2.21,Simulated based on NCRB patterns
+2020,Delhi,Assault,1260.0,1248.0,6.3,Simulated based on NCRB patterns
+2020,Delhi,Murder,148.0,169.0,0.74,Simulated based on NCRB patterns
+2020,Delhi,Crime Against Women,1120.0,1167.0,5.6,Simulated based on NCRB patterns
+2020,Delhi,Kidnapping,877.0,977.0,4.38,Simulated based on NCRB patterns
+2020,Delhi,Cyber Crime,1068.0,1058.0,5.34,Simulated based on NCRB patterns
+2020,Delhi,Cheating,4104.0,4553.0,20.52,Simulated based on NCRB patterns
+2020,Delhi,Riots,468.0,459.0,2.34,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Theft,7330.0,7233.0,13.33,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Burglary,2247.0,2332.0,4.09,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Robbery,603.0,689.0,1.1,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Assault,2435.0,2622.0,4.43,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Murder,233.0,254.0,0.42,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Crime Against Women,3624.0,3578.0,6.59,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Kidnapping,673.0,702.0,1.22,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Cyber Crime,1927.0,2021.0,3.5,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Cheating,3630.0,3521.0,6.6,Simulated based on NCRB patterns
+2020,Andhra Pradesh,Riots,454.0,472.0,0.83,Simulated based on NCRB patterns
+2020,Telangana,Theft,9196.0,9602.0,22.99,Simulated based on NCRB patterns
+2020,Telangana,Burglary,1980.0,2148.0,4.95,Simulated based on NCRB patterns
+2020,Telangana,Robbery,582.0,579.0,1.46,Simulated based on NCRB patterns
+2020,Telangana,Assault,1503.0,1636.0,3.76,Simulated based on NCRB patterns
+2020,Telangana,Murder,185.0,207.0,0.46,Simulated based on NCRB patterns
+2020,Telangana,Crime Against Women,2078.0,2082.0,5.2,Simulated based on NCRB patterns
+2020,Telangana,Kidnapping,780.0,812.0,1.95,Simulated based on NCRB patterns
+2020,Telangana,Cyber Crime,984.0,1127.0,2.46,Simulated based on NCRB patterns
+2020,Telangana,Cheating,2948.0,2965.0,7.37,Simulated based on NCRB patterns
+2020,Telangana,Riots,379.0,1717.0,0.95,Simulated based on NCRB patterns
+2020,Bihar,Theft,10129.0,11302.0,8.1,Simulated based on NCRB patterns
+2020,Bihar,Burglary,4428.0,4829.0,3.54,Simulated based on NCRB patterns
+2020,Bihar,Robbery,897.0,906.0,0.72,Simulated based on NCRB patterns
+2020,Bihar,Assault,2563.0,2815.0,2.05,Simulated based on NCRB patterns
+2020,Bihar,Murder,312.0,352.0,0.25,Simulated based on NCRB patterns
+2020,Bihar,Crime Against Women,4240.0,4701.0,3.39,Simulated based on NCRB patterns
+2020,Bihar,Kidnapping,1365.0,1314.0,1.09,Simulated based on NCRB patterns
+2020,Bihar,Cyber Crime,2685.0,2601.0,2.15,Simulated based on NCRB patterns
+2020,Bihar,Cheating,4642.0,4890.0,3.71,Simulated based on NCRB patterns
+2020,Bihar,Riots,700.0,773.0,0.56,Simulated based on NCRB patterns
+2020,Odisha,Theft,9624.0,10281.0,21.39,Simulated based on NCRB patterns
+2020,Odisha,Burglary,2821.0,2738.0,6.27,Simulated based on NCRB patterns
+2020,Odisha,Robbery,498.0,547.0,1.11,Simulated based on NCRB patterns
+2020,Odisha,Assault,1688.0,1689.0,3.75,Simulated based on NCRB patterns
+2020,Odisha,Murder,124.0,141.0,0.28,Simulated based on NCRB patterns
+2020,Odisha,Crime Against Women,1379.0,1478.0,3.06,Simulated based on NCRB patterns
+2020,Odisha,Kidnapping,650.0,721.0,1.44,Simulated based on NCRB patterns
+2020,Odisha,Cyber Crime,917.0,1042.0,2.04,Simulated based on NCRB patterns
+2020,Odisha,Cheating,2160.0,2271.0,4.8,Simulated based on NCRB patterns
+2020,Odisha,Riots,240.0,275.0,0.53,Simulated based on NCRB patterns
+2020,Punjab,Theft,1993.0,2255.0,6.64,Simulated based on NCRB patterns
+2020,Punjab,Burglary,759.0,846.0,2.5,Simulated based on NCRB patterns
+2020,Punjab,Robbery,347.0,347.0,1.16,Simulated based on NCRB patterns
+2020,Punjab,Assault,1326.0,1290.0,4.42,Simulated based on NCRB patterns
+2020,Punjab,Murder,116.0,127.0,0.39,Simulated based on NCRB patterns
+2020,Punjab,Crime Against Women,997.0,1134.0,3.32,Simulated based on NCRB patterns
+2020,Punjab,Kidnapping,607.0,653.0,2.02,Simulated based on NCRB patterns
+2020,Punjab,Cyber Crime,1057.0,1157.0,3.52,Simulated based on NCRB patterns
+2020,Punjab,Cheating,1242.0,1182.0,4.14,Simulated based on NCRB patterns
+2020,Punjab,Riots,290.0,308.0,0.97,Simulated based on NCRB patterns
+2021,Karnataka,Theft,11331.0,12242.0,16.19,Simulated based on NCRB patterns
+2021,Karnataka,Burglary,2208.0,2394.0,3.15,Simulated based on NCRB patterns
+2021,Karnataka,Robbery,868.0,967.0,1.24,Simulated based on NCRB patterns
+2021,Karnataka,Assault,1867.0,1892.0,2.67,Simulated based on NCRB patterns
+2021,Karnataka,Murder,244.0,250.0,0.35,Simulated based on NCRB patterns
+2021,Karnataka,Crime Against Women,3039.0,3428.0,4.34,Simulated based on NCRB patterns
+2021,Karnataka,Kidnapping,1284.0,1307.0,1.83,Simulated based on NCRB patterns
+2021,Karnataka,Cyber Crime,2173.0,2358.0,3.1,Simulated based on NCRB patterns
+2021,Karnataka,Cheating,3280.0,3567.0,4.69,Simulated based on NCRB patterns
+2021,Karnataka,Riots,468.0,491.0,0.67,Simulated based on NCRB patterns
+2021,Maharashtra,Theft,1627.5,13967.0,11.38,Simulated based on NCRB patterns
+2021,Maharashtra,Burglary,4268.0,4301.0,3.41,Simulated based on NCRB patterns
+2021,Maharashtra,Robbery,1184.0,1267.0,0.95,Simulated based on NCRB patterns
+2021,Maharashtra,Assault,3089.0,3528.0,2.47,Simulated based on NCRB patterns
+2021,Maharashtra,Murder,270.0,286.0,0.22,Simulated based on NCRB patterns
+2021,Maharashtra,Crime Against Women,4038.0,4191.0,3.23,Simulated based on NCRB patterns
+2021,Maharashtra,Kidnapping,1582.0,1588.0,1.27,Simulated based on NCRB patterns
+2021,Maharashtra,Cyber Crime,2522.0,2688.0,2.02,Simulated based on NCRB patterns
+2021,Maharashtra,Cheating,3502.0,4022.0,2.8,Simulated based on NCRB patterns
+2021,Maharashtra,Riots,691.0,742.0,0.55,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Theft,22888.0,22786.0,9.95,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Burglary,4560.0,4818.0,1.98,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Robbery,1360.0,1367.0,0.59,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Assault,3805.0,3966.0,1.65,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Murder,316.0,318.0,0.14,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Crime Against Women,5534.0,5823.0,2.41,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Kidnapping,1967.0,2194.0,0.86,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Cyber Crime,3407.0,3373.0,1.48,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Cheating,7045.0,1717.0,3.06,Simulated based on NCRB patterns
+2021,Uttar Pradesh,Riots,585.0,636.0,0.25,Simulated based on NCRB patterns
+2021,Tamil Nadu,Theft,7656.0,8504.0,10.21,Simulated based on NCRB patterns
+2021,Tamil Nadu,Burglary,2137.0,2033.0,2.85,Simulated based on NCRB patterns
+2021,Tamil Nadu,Robbery,828.0,909.0,1.1,Simulated based on NCRB patterns
+2021,Tamil Nadu,Assault,2392.0,2587.0,3.19,Simulated based on NCRB patterns
+2021,Tamil Nadu,Murder,214.0,206.0,0.29,Simulated based on NCRB patterns
+2021,Tamil Nadu,Crime Against Women,2154.0,2196.0,2.87,Simulated based on NCRB patterns
+2021,Tamil Nadu,Kidnapping,653.0,630.0,0.87,Simulated based on NCRB patterns
+2021,Tamil Nadu,Cyber Crime,1879.0,1803.0,2.51,Simulated based on NCRB patterns
+2021,Tamil Nadu,Cheating,3023.0,3357.0,4.03,Simulated based on NCRB patterns
+2021,Tamil Nadu,Riots,386.0,391.0,0.51,Simulated based on NCRB patterns
+2021,Gujarat,Theft,8919.0,9111.0,12.74,Simulated based on NCRB patterns
+2021,Gujarat,Burglary,2923.0,3070.0,4.18,Simulated based on NCRB patterns
+2021,Gujarat,Robbery,691.0,689.0,0.99,Simulated based on NCRB patterns
+2021,Gujarat,Assault,1758.0,1864.0,2.51,Simulated based on NCRB patterns
+2021,Gujarat,Murder,196.0,197.0,0.28,Simulated based on NCRB patterns
+2021,Gujarat,Crime Against Women,1447.0,1717.0,2.07,Simulated based on NCRB patterns
+2021,Gujarat,Kidnapping,1627.5,1023.0,1.31,Simulated based on NCRB patterns
+2021,Gujarat,Cyber Crime,1708.0,1730.0,2.44,Simulated based on NCRB patterns
+2021,Gujarat,Cheating,2942.0,3259.0,4.2,Simulated based on NCRB patterns
+2021,Gujarat,Riots,527.0,540.0,0.75,Simulated based on NCRB patterns
+2021,Rajasthan,Theft,4722.0,1717.0,5.9,Simulated based on NCRB patterns
+2021,Rajasthan,Burglary,2916.0,3186.0,3.65,Simulated based on NCRB patterns
+2021,Rajasthan,Robbery,733.0,740.0,0.92,Simulated based on NCRB patterns
+2021,Rajasthan,Assault,2248.0,2157.0,2.81,Simulated based on NCRB patterns
+2021,Rajasthan,Murder,151.0,149.0,0.19,Simulated based on NCRB patterns
+2021,Rajasthan,Crime Against Women,1377.0,1519.0,1.72,Simulated based on NCRB patterns
+2021,Rajasthan,Kidnapping,1219.0,1273.0,1.52,Simulated based on NCRB patterns
+2021,Rajasthan,Cyber Crime,1372.0,1470.0,1.72,Simulated based on NCRB patterns
+2021,Rajasthan,Cheating,2947.0,3179.0,3.68,Simulated based on NCRB patterns
+2021,Rajasthan,Riots,592.0,667.0,0.74,Simulated based on NCRB patterns
+2021,West Bengal,Theft,11281.0,1717.0,11.28,Simulated based on NCRB patterns
+2021,West Bengal,Burglary,1627.5,2923.0,2.87,Simulated based on NCRB patterns
+2021,West Bengal,Robbery,455.0,1717.0,0.45,Simulated based on NCRB patterns
+2021,West Bengal,Assault,2434.0,2781.0,2.43,Simulated based on NCRB patterns
+2021,West Bengal,Murder,284.0,299.0,0.28,Simulated based on NCRB patterns
+2021,West Bengal,Crime Against Women,3475.0,3836.0,3.47,Simulated based on NCRB patterns
+2021,West Bengal,Kidnapping,1282.0,1717.0,1.28,Simulated based on NCRB patterns
+2021,West Bengal,Cyber Crime,2680.0,2892.0,2.68,Simulated based on NCRB patterns
+2021,West Bengal,Cheating,4330.0,4789.0,4.33,Simulated based on NCRB patterns
+2021,West Bengal,Riots,584.0,562.0,0.58,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Theft,10048.0,9661.0,11.82,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Burglary,4288.0,4923.0,5.04,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Robbery,590.0,583.0,0.69,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Assault,2062.0,2197.0,2.43,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Murder,305.0,305.0,0.36,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Crime Against Women,2301.0,2402.0,2.71,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Kidnapping,982.0,959.0,1.16,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Cyber Crime,2733.0,2869.0,3.22,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Cheating,3764.0,3987.0,4.43,Simulated based on NCRB patterns
+2021,Madhya Pradesh,Riots,657.0,682.0,0.77,Simulated based on NCRB patterns
+2021,Kerala,Theft,4741.0,5414.0,13.55,Simulated based on NCRB patterns
+2021,Kerala,Burglary,2117.0,2312.0,6.05,Simulated based on NCRB patterns
+2021,Kerala,Robbery,723.0,697.0,2.07,Simulated based on NCRB patterns
+2021,Kerala,Assault,646.0,716.0,1.85,Simulated based on NCRB patterns
+2021,Kerala,Murder,145.0,159.0,0.41,Simulated based on NCRB patterns
+2021,Kerala,Crime Against Women,1550.0,1549.0,4.43,Simulated based on NCRB patterns
+2021,Kerala,Kidnapping,1627.5,1717.0,2.75,Simulated based on NCRB patterns
+2021,Kerala,Cyber Crime,1183.0,1342.0,3.38,Simulated based on NCRB patterns
+2021,Kerala,Cheating,2761.0,3025.0,7.89,Simulated based on NCRB patterns
+2021,Kerala,Riots,234.0,244.0,0.67,Simulated based on NCRB patterns
+2021,Delhi,Theft,8688.0,9979.0,43.44,Simulated based on NCRB patterns
+2021,Delhi,Burglary,2136.0,2196.0,10.68,Simulated based on NCRB patterns
+2021,Delhi,Robbery,260.0,287.0,1.3,Simulated based on NCRB patterns
+2021,Delhi,Assault,2073.0,2241.0,10.37,Simulated based on NCRB patterns
+2021,Delhi,Murder,162.0,161.0,0.81,Simulated based on NCRB patterns
+2021,Delhi,Crime Against Women,1455.0,1634.0,7.28,Simulated based on NCRB patterns
+2021,Delhi,Kidnapping,1254.0,1320.0,6.27,Simulated based on NCRB patterns
+2021,Delhi,Cyber Crime,763.0,861.0,3.81,Simulated based on NCRB patterns
+2021,Delhi,Cheating,2604.0,2732.0,13.02,Simulated based on NCRB patterns
+2021,Delhi,Riots,511.0,519.0,2.56,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Theft,2791.0,3104.0,5.07,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Burglary,2624.0,2897.0,4.77,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Robbery,333.0,344.0,0.61,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Assault,1943.0,1845.0,3.53,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Murder,1627.5,130.0,0.24,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Crime Against Women,1602.0,1593.0,2.91,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Kidnapping,511.0,518.0,0.93,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Cyber Crime,1245.0,1275.0,2.26,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Cheating,2551.0,2724.0,4.64,Simulated based on NCRB patterns
+2021,Andhra Pradesh,Riots,542.0,591.0,0.99,Simulated based on NCRB patterns
+2021,Telangana,Theft,8500.0,8579.0,21.25,Simulated based on NCRB patterns
+2021,Telangana,Burglary,1310.0,1379.0,3.28,Simulated based on NCRB patterns
+2021,Telangana,Robbery,620.0,677.0,1.55,Simulated based on NCRB patterns
+2021,Telangana,Assault,2019.0,2212.0,5.05,Simulated based on NCRB patterns
+2021,Telangana,Murder,136.0,138.0,0.34,Simulated based on NCRB patterns
+2021,Telangana,Crime Against Women,1374.0,1505.0,3.44,Simulated based on NCRB patterns
+2021,Telangana,Kidnapping,564.0,624.0,1.41,Simulated based on NCRB patterns
+2021,Telangana,Cyber Crime,1627.5,1345.0,3.01,Simulated based on NCRB patterns
+2021,Telangana,Cheating,1561.0,1703.0,3.9,Simulated based on NCRB patterns
+2021,Telangana,Riots,324.0,311.0,0.81,Simulated based on NCRB patterns
+2021,Bihar,Theft,12984.0,13770.0,10.39,Simulated based on NCRB patterns
+2021,Bihar,Burglary,3421.0,3357.0,2.74,Simulated based on NCRB patterns
+2021,Bihar,Robbery,1058.0,1058.0,0.85,Simulated based on NCRB patterns
+2021,Bihar,Assault,1627.5,3367.0,2.38,Simulated based on NCRB patterns
+2021,Bihar,Murder,190.0,192.0,0.15,Simulated based on NCRB patterns
+2021,Bihar,Crime Against Women,3524.0,3864.0,2.82,Simulated based on NCRB patterns
+2021,Bihar,Kidnapping,1229.0,1336.0,0.98,Simulated based on NCRB patterns
+2021,Bihar,Cyber Crime,1609.0,1832.0,1.29,Simulated based on NCRB patterns
+2021,Bihar,Cheating,4230.0,4653.0,3.38,Simulated based on NCRB patterns
+2021,Bihar,Riots,467.0,484.0,0.37,Simulated based on NCRB patterns
+2021,Odisha,Theft,5939.0,6518.0,13.2,Simulated based on NCRB patterns
+2021,Odisha,Burglary,1422.0,1463.0,3.16,Simulated based on NCRB patterns
+2021,Odisha,Robbery,341.0,368.0,0.76,Simulated based on NCRB patterns
+2021,Odisha,Assault,988.0,953.0,2.2,Simulated based on NCRB patterns
+2021,Odisha,Murder,219.0,1717.0,0.49,Simulated based on NCRB patterns
+2021,Odisha,Crime Against Women,2497.0,2497.0,5.55,Simulated based on NCRB patterns
+2021,Odisha,Kidnapping,467.0,499.0,1.04,Simulated based on NCRB patterns
+2021,Odisha,Cyber Crime,855.0,838.0,1.9,Simulated based on NCRB patterns
+2021,Odisha,Cheating,2693.0,2935.0,5.98,Simulated based on NCRB patterns
+2021,Odisha,Riots,187.0,199.0,0.42,Simulated based on NCRB patterns
+2021,Punjab,Theft,7848.0,7751.0,26.16,Simulated based on NCRB patterns
+2021,Punjab,Burglary,1541.0,1466.0,5.14,Simulated based on NCRB patterns
+2021,Punjab,Robbery,400.0,400.0,2.5,Simulated based on NCRB patterns
+2021,Punjab,Assault,1631.0,1741.0,5.44,Simulated based on NCRB patterns
+2021,Punjab,Murder,103.0,101.0,2.5,Simulated based on NCRB patterns
+2021,Punjab,Crime Against Women,1684.0,1683.0,5.61,Simulated based on NCRB patterns
+2021,Punjab,Kidnapping,614.0,673.0,2.05,Simulated based on NCRB patterns
+2021,Punjab,Cyber Crime,781.0,890.0,2.6,Simulated based on NCRB patterns
+2021,Punjab,Cheating,2156.0,2134.0,7.19,Simulated based on NCRB patterns
+2021,Punjab,Riots,354.0,373.0,1.18,Simulated based on NCRB patterns
+2022,Karnataka,Theft,10945.0,10986.0,15.64,Simulated based on NCRB patterns
+2022,Karnataka,Burglary,4227.0,4681.0,6.04,Simulated based on NCRB patterns
+2022,Karnataka,Robbery,569.0,590.0,0.81,Simulated based on NCRB patterns
+2022,Karnataka,Assault,2753.0,3069.0,3.93,Simulated based on NCRB patterns
+2022,Karnataka,Murder,199.0,191.0,0.28,Simulated based on NCRB patterns
+2022,Karnataka,Crime Against Women,1364.0,1504.0,1.95,Simulated based on NCRB patterns
+2022,Karnataka,Kidnapping,927.0,893.0,1.32,Simulated based on NCRB patterns
+2022,Karnataka,Cyber Crime,1545.0,1719.0,2.21,Simulated based on NCRB patterns
+2022,Karnataka,Cheating,2486.0,2617.0,3.55,Simulated based on NCRB patterns
+2022,Karnataka,Riots,357.0,398.0,0.51,Simulated based on NCRB patterns
+2022,Maharashtra,Theft,14149.0,14444.0,11.32,Simulated based on NCRB patterns
+2022,Maharashtra,Burglary,4704.0,4565.0,3.76,Simulated based on NCRB patterns
+2022,Maharashtra,Robbery,1135.0,1231.0,0.91,Simulated based on NCRB patterns
+2022,Maharashtra,Assault,3098.0,3215.0,2.48,Simulated based on NCRB patterns
+2022,Maharashtra,Murder,348.0,346.0,2.5,Simulated based on NCRB patterns
+2022,Maharashtra,Crime Against Women,3454.0,3777.0,2.76,Simulated based on NCRB patterns
+2022,Maharashtra,Kidnapping,1460.0,1417.0,1.17,Simulated based on NCRB patterns
+2022,Maharashtra,Cyber Crime,2228.0,2225.0,1.78,Simulated based on NCRB patterns
+2022,Maharashtra,Cheating,6166.0,6370.0,4.93,Simulated based on NCRB patterns
+2022,Maharashtra,Riots,928.0,1011.0,0.74,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Theft,18255.0,19286.0,7.94,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Burglary,6077.0,6182.0,2.64,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Robbery,1448.0,1434.0,0.63,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Assault,3854.0,4272.0,1.68,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Murder,1627.5,461.0,0.2,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Crime Against Women,5388.0,6019.0,2.34,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Kidnapping,2226.0,2315.0,0.97,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Cyber Crime,3065.0,3197.0,1.33,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Cheating,6567.0,6326.0,2.86,Simulated based on NCRB patterns
+2022,Uttar Pradesh,Riots,885.0,1012.0,0.38,Simulated based on NCRB patterns
+2022,Tamil Nadu,Theft,12000.0,12440.0,16.0,Simulated based on NCRB patterns
+2022,Tamil Nadu,Burglary,2692.0,2675.0,3.59,Simulated based on NCRB patterns
+2022,Tamil Nadu,Robbery,629.0,688.0,2.5,Simulated based on NCRB patterns
+2022,Tamil Nadu,Assault,1167.0,1159.0,2.5,Simulated based on NCRB patterns
+2022,Tamil Nadu,Murder,242.0,256.0,0.32,Simulated based on NCRB patterns
+2022,Tamil Nadu,Crime Against Women,3007.0,3326.0,4.01,Simulated based on NCRB patterns
+2022,Tamil Nadu,Kidnapping,1172.0,1258.0,1.56,Simulated based on NCRB patterns
+2022,Tamil Nadu,Cyber Crime,1477.0,1666.0,1.97,Simulated based on NCRB patterns
+2022,Tamil Nadu,Cheating,4874.0,5497.0,6.5,Simulated based on NCRB patterns
+2022,Tamil Nadu,Riots,587.0,613.0,0.78,Simulated based on NCRB patterns
+2022,Gujarat,Theft,6620.0,6573.0,9.46,Simulated based on NCRB patterns
+2022,Gujarat,Burglary,2259.0,2230.0,3.23,Simulated based on NCRB patterns
+2022,Gujarat,Robbery,736.0,816.0,1.05,Simulated based on NCRB patterns
+2022,Gujarat,Assault,2443.0,2779.0,3.49,Simulated based on NCRB patterns
+2022,Gujarat,Murder,224.0,222.0,0.32,Simulated based on NCRB patterns
+2022,Gujarat,Crime Against Women,1898.0,2112.0,2.71,Simulated based on NCRB patterns
+2022,Gujarat,Kidnapping,1048.0,1072.0,1.5,Simulated based on NCRB patterns
+2022,Gujarat,Cyber Crime,1447.0,1384.0,2.07,Simulated based on NCRB patterns
+2022,Gujarat,Cheating,3371.0,3420.0,4.82,Simulated based on NCRB patterns
+2022,Gujarat,Riots,413.0,466.0,0.59,Simulated based on NCRB patterns
+2022,Rajasthan,Theft,10538.0,10152.0,13.17,Simulated based on NCRB patterns
+2022,Rajasthan,Burglary,2040.0,2243.0,2.55,Simulated based on NCRB patterns
+2022,Rajasthan,Robbery,567.0,541.0,0.71,Simulated based on NCRB patterns
+2022,Rajasthan,Assault,2050.0,2075.0,2.5,Simulated based on NCRB patterns
+2022,Rajasthan,Murder,243.0,267.0,0.3,Simulated based on NCRB patterns
+2022,Rajasthan,Crime Against Women,3370.0,3581.0,4.21,Simulated based on NCRB patterns
+2022,Rajasthan,Kidnapping,1112.0,1224.0,1.39,Simulated based on NCRB patterns
+2022,Rajasthan,Cyber Crime,1808.0,1800.0,2.26,Simulated based on NCRB patterns
+2022,Rajasthan,Cheating,3875.0,3845.0,4.84,Simulated based on NCRB patterns
+2022,Rajasthan,Riots,269.0,298.0,0.34,Simulated based on NCRB patterns
+2022,West Bengal,Theft,15108.0,16399.0,15.11,Simulated based on NCRB patterns
+2022,West Bengal,Burglary,3183.0,3342.0,3.18,Simulated based on NCRB patterns
+2022,West Bengal,Robbery,728.0,784.0,0.73,Simulated based on NCRB patterns
+2022,West Bengal,Assault,2301.0,2395.0,2.3,Simulated based on NCRB patterns
+2022,West Bengal,Murder,321.0,358.0,0.32,Simulated based on NCRB patterns
+2022,West Bengal,Crime Against Women,3549.0,3718.0,3.55,Simulated based on NCRB patterns
+2022,West Bengal,Kidnapping,1346.0,1435.0,1.35,Simulated based on NCRB patterns
+2022,West Bengal,Cyber Crime,2023.0,1934.0,2.02,Simulated based on NCRB patterns
+2022,West Bengal,Cheating,3352.0,3762.0,3.35,Simulated based on NCRB patterns
+2022,West Bengal,Riots,622.0,626.0,0.62,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Theft,10906.0,12483.0,12.83,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Burglary,3762.0,3826.0,4.43,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Robbery,749.0,722.0,0.88,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Assault,2004.0,2011.0,2.36,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Murder,231.0,232.0,0.27,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Crime Against Women,3123.0,3112.0,3.67,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Kidnapping,1067.0,1058.0,1.26,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Cyber Crime,2018.0,2266.0,2.37,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Cheating,4329.0,4808.0,5.09,Simulated based on NCRB patterns
+2022,Madhya Pradesh,Riots,341.0,333.0,0.4,Simulated based on NCRB patterns
+2022,Kerala,Theft,5438.0,5499.0,15.54,Simulated based on NCRB patterns
+2022,Kerala,Burglary,1229.0,1280.0,3.51,Simulated based on NCRB patterns
+2022,Kerala,Robbery,492.0,498.0,1.41,Simulated based on NCRB patterns
+2022,Kerala,Assault,1425.0,1607.0,4.07,Simulated based on NCRB patterns
+2022,Kerala,Murder,123.0,128.0,0.35,Simulated based on NCRB patterns
+2022,Kerala,Crime Against Women,2477.0,2554.0,7.08,Simulated based on NCRB patterns
+2022,Kerala,Kidnapping,575.0,655.0,1.64,Simulated based on NCRB patterns
+2022,Kerala,Cyber Crime,937.0,981.0,2.68,Simulated based on NCRB patterns
+2022,Kerala,Cheating,3207.0,3137.0,9.16,Simulated based on NCRB patterns
+2022,Kerala,Riots,163.0,161.0,0.47,Simulated based on NCRB patterns
+2022,Delhi,Theft,4990.0,5114.0,24.95,Simulated based on NCRB patterns
+2022,Delhi,Burglary,2387.0,2533.0,11.94,Simulated based on NCRB patterns
+2022,Delhi,Robbery,374.0,371.0,1.87,Simulated based on NCRB patterns
+2022,Delhi,Assault,1926.0,1829.0,9.63,Simulated based on NCRB patterns
+2022,Delhi,Murder,133.0,138.0,0.67,Simulated based on NCRB patterns
+2022,Delhi,Crime Against Women,2232.0,2531.0,11.16,Simulated based on NCRB patterns
+2022,Delhi,Kidnapping,875.0,913.0,4.38,Simulated based on NCRB patterns
+2022,Delhi,Cyber Crime,1279.0,1339.0,6.39,Simulated based on NCRB patterns
+2022,Delhi,Cheating,2305.0,2571.0,11.53,Simulated based on NCRB patterns
+2022,Delhi,Riots,498.0,507.0,2.49,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Theft,9016.0,8655.0,16.39,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Burglary,4953.0,5536.0,9.01,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Robbery,514.0,550.0,0.93,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Assault,1948.0,2162.0,3.54,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Murder,147.0,159.0,0.27,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Crime Against Women,1627.5,2519.0,4.76,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Kidnapping,738.0,752.0,1.34,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Cyber Crime,1779.0,2022.0,3.23,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Cheating,3651.0,4160.0,6.64,Simulated based on NCRB patterns
+2022,Andhra Pradesh,Riots,354.0,1717.0,0.64,Simulated based on NCRB patterns
+2022,Telangana,Theft,8952.0,10277.0,22.38,Simulated based on NCRB patterns
+2022,Telangana,Burglary,3170.0,3292.0,7.92,Simulated based on NCRB patterns
+2022,Telangana,Robbery,636.0,612.0,1.59,Simulated based on NCRB patterns
+2022,Telangana,Assault,1534.0,1503.0,3.83,Simulated based on NCRB patterns
+2022,Telangana,Murder,153.0,165.0,0.38,Simulated based on NCRB patterns
+2022,Telangana,Crime Against Women,1083.0,1224.0,2.71,Simulated based on NCRB patterns
+2022,Telangana,Kidnapping,596.0,614.0,1.49,Simulated based on NCRB patterns
+2022,Telangana,Cyber Crime,2005.0,2030.0,5.01,Simulated based on NCRB patterns
+2022,Telangana,Cheating,2303.0,2385.0,5.76,Simulated based on NCRB patterns
+2022,Telangana,Riots,254.0,268.0,0.64,Simulated based on NCRB patterns
+2022,Bihar,Theft,9263.0,9104.0,7.41,Simulated based on NCRB patterns
+2022,Bihar,Burglary,4992.0,5085.0,3.99,Simulated based on NCRB patterns
+2022,Bihar,Robbery,939.0,1015.0,0.75,Simulated based on NCRB patterns
+2022,Bihar,Assault,3272.0,3115.0,2.62,Simulated based on NCRB patterns
+2022,Bihar,Murder,219.0,213.0,0.18,Simulated based on NCRB patterns
+2022,Bihar,Crime Against Women,4626.0,4945.0,3.7,Simulated based on NCRB patterns
+2022,Bihar,Kidnapping,1135.0,1117.0,0.91,Simulated based on NCRB patterns
+2022,Bihar,Cyber Crime,2279.0,2538.0,1.82,Simulated based on NCRB patterns
+2022,Bihar,Cheating,3069.0,2946.0,2.46,Simulated based on NCRB patterns
+2022,Bihar,Riots,513.0,510.0,0.41,Simulated based on NCRB patterns
+2022,Odisha,Theft,8565.0,9542.0,19.03,Simulated based on NCRB patterns
+2022,Odisha,Burglary,1705.0,1894.0,3.79,Simulated based on NCRB patterns
+2022,Odisha,Robbery,252.0,281.0,0.56,Simulated based on NCRB patterns
+2022,Odisha,Assault,165.0,183.0,0.37,Simulated based on NCRB patterns
+2022,Odisha,Murder,152.0,160.0,0.34,Simulated based on NCRB patterns
+2022,Odisha,Crime Against Women,2007.0,1971.0,4.46,Simulated based on NCRB patterns
+2022,Odisha,Kidnapping,642.0,663.0,1.43,Simulated based on NCRB patterns
+2022,Odisha,Cyber Crime,1263.0,1367.0,2.81,Simulated based on NCRB patterns
+2022,Odisha,Cheating,3269.0,3638.0,7.26,Simulated based on NCRB patterns
+2022,Odisha,Riots,286.0,277.0,0.64,Simulated based on NCRB patterns
+2022,Punjab,Theft,4488.0,4618.0,14.96,Simulated based on NCRB patterns
+2022,Punjab,Burglary,1877.0,1798.0,6.26,Simulated based on NCRB patterns
+2022,Punjab,Robbery,192.0,201.0,0.64,Simulated based on NCRB patterns
+2022,Punjab,Assault,1404.0,1582.0,4.68,Simulated based on NCRB patterns
+2022,Punjab,Murder,68.0,74.0,0.23,Simulated based on NCRB patterns
+2022,Punjab,Crime Against Women,2476.0,2714.0,8.25,Simulated based on NCRB patterns
+2022,Punjab,Kidnapping,900.0,932.0,3.0,Simulated based on NCRB patterns
+2022,Punjab,Cyber Crime,1102.0,1232.0,3.67,Simulated based on NCRB patterns
+2022,Punjab,Cheating,736.0,1717.0,2.45,Simulated based on NCRB patterns
+2022,Punjab,Riots,355.0,405.0,1.18,Simulated based on NCRB patterns
+2023,Karnataka,Theft,10883.0,12399.0,15.55,Simulated based on NCRB patterns
+2023,Karnataka,Burglary,1627.5,3575.0,4.45,Simulated based on NCRB patterns
+2023,Karnataka,Robbery,550.0,625.0,0.79,Simulated based on NCRB patterns
+2023,Karnataka,Assault,2142.0,2166.0,3.06,Simulated based on NCRB patterns
+2023,Karnataka,Murder,184.0,202.0,0.26,Simulated based on NCRB patterns
+2023,Karnataka,Crime Against Women,1627.5,1701.0,2.51,Simulated based on NCRB patterns
+2023,Karnataka,Kidnapping,881.0,841.0,1.26,Simulated based on NCRB patterns
+2023,Karnataka,Cyber Crime,1420.0,1414.0,2.03,Simulated based on NCRB patterns
+2023,Karnataka,Cheating,1867.0,1717.0,2.67,Simulated based on NCRB patterns
+2023,Karnataka,Riots,571.0,577.0,0.82,Simulated based on NCRB patterns
+2023,Maharashtra,Theft,14482.0,14555.0,11.59,Simulated based on NCRB patterns
+2023,Maharashtra,Burglary,4776.0,4895.0,3.82,Simulated based on NCRB patterns
+2023,Maharashtra,Robbery,1144.0,1138.0,0.92,Simulated based on NCRB patterns
+2023,Maharashtra,Assault,3451.0,3344.0,2.76,Simulated based on NCRB patterns
+2023,Maharashtra,Murder,193.0,196.0,0.15,Simulated based on NCRB patterns
+2023,Maharashtra,Crime Against Women,3753.0,3994.0,3.0,Simulated based on NCRB patterns
+2023,Maharashtra,Kidnapping,1516.0,1549.0,1.21,Simulated based on NCRB patterns
+2023,Maharashtra,Cyber Crime,2439.0,2333.0,1.95,Simulated based on NCRB patterns
+2023,Maharashtra,Cheating,4412.0,4973.0,3.53,Simulated based on NCRB patterns
+2023,Maharashtra,Riots,797.0,822.0,0.64,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Theft,19556.0,20130.0,8.5,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Burglary,5826.0,6316.0,2.53,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Robbery,1453.0,1632.0,0.63,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Assault,4783.0,4937.0,2.08,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Murder,379.0,430.0,0.16,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Crime Against Women,1627.5,5617.0,2.21,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Kidnapping,1765.0,1946.0,0.77,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Cyber Crime,3046.0,2970.0,1.32,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Cheating,7487.0,8002.0,3.26,Simulated based on NCRB patterns
+2023,Uttar Pradesh,Riots,762.0,789.0,0.33,Simulated based on NCRB patterns
+2023,Tamil Nadu,Theft,7499.0,8061.0,10.0,Simulated based on NCRB patterns
+2023,Tamil Nadu,Burglary,3473.0,3390.0,4.63,Simulated based on NCRB patterns
+2023,Tamil Nadu,Robbery,592.0,619.0,0.79,Simulated based on NCRB patterns
+2023,Tamil Nadu,Assault,2722.0,2593.0,3.63,Simulated based on NCRB patterns
+2023,Tamil Nadu,Murder,167.0,176.0,0.22,Simulated based on NCRB patterns
+2023,Tamil Nadu,Crime Against Women,3691.0,4219.0,4.92,Simulated based on NCRB patterns
+2023,Tamil Nadu,Kidnapping,1082.0,1042.0,1.44,Simulated based on NCRB patterns
+2023,Tamil Nadu,Cyber Crime,2875.0,3258.0,3.83,Simulated based on NCRB patterns
+2023,Tamil Nadu,Cheating,3771.0,4108.0,5.03,Simulated based on NCRB patterns
+2023,Tamil Nadu,Riots,294.0,319.0,2.5,Simulated based on NCRB patterns
+2023,Gujarat,Theft,7037.0,7616.0,10.05,Simulated based on NCRB patterns
+2023,Gujarat,Burglary,2304.0,2524.0,3.29,Simulated based on NCRB patterns
+2023,Gujarat,Robbery,528.0,511.0,0.75,Simulated based on NCRB patterns
+2023,Gujarat,Assault,1809.0,1755.0,2.58,Simulated based on NCRB patterns
+2023,Gujarat,Murder,1627.5,156.0,0.22,Simulated based on NCRB patterns
+2023,Gujarat,Crime Against Women,3165.0,3612.0,4.52,Simulated based on NCRB patterns
+2023,Gujarat,Kidnapping,505.0,541.0,0.72,Simulated based on NCRB patterns
+2023,Gujarat,Cyber Crime,1978.0,2003.0,2.83,Simulated based on NCRB patterns
+2023,Gujarat,Cheating,4363.0,4907.0,6.23,Simulated based on NCRB patterns
+2023,Gujarat,Riots,191.0,193.0,0.27,Simulated based on NCRB patterns
+2023,Rajasthan,Theft,7293.0,7122.0,9.12,Simulated based on NCRB patterns
+2023,Rajasthan,Burglary,3710.0,4039.0,4.64,Simulated based on NCRB patterns
+2023,Rajasthan,Robbery,984.0,1056.0,1.23,Simulated based on NCRB patterns
+2023,Rajasthan,Assault,2159.0,2242.0,2.7,Simulated based on NCRB patterns
+2023,Rajasthan,Murder,213.0,227.0,0.27,Simulated based on NCRB patterns
+2023,Rajasthan,Crime Against Women,2099.0,2038.0,2.62,Simulated based on NCRB patterns
+2023,Rajasthan,Kidnapping,1328.0,1272.0,1.66,Simulated based on NCRB patterns
+2023,Rajasthan,Cyber Crime,1978.0,2000.0,2.47,Simulated based on NCRB patterns
+2023,Rajasthan,Cheating,4792.0,4902.0,5.99,Simulated based on NCRB patterns
+2023,Rajasthan,Riots,537.0,585.0,0.67,Simulated based on NCRB patterns
+2023,West Bengal,Theft,9147.0,9925.0,9.15,Simulated based on NCRB patterns
+2023,West Bengal,Burglary,4268.0,4406.0,4.27,Simulated based on NCRB patterns
+2023,West Bengal,Robbery,904.0,927.0,0.9,Simulated based on NCRB patterns
+2023,West Bengal,Assault,2554.0,2509.0,2.55,Simulated based on NCRB patterns
+2023,West Bengal,Murder,200.0,194.0,0.2,Simulated based on NCRB patterns
+2023,West Bengal,Crime Against Women,2151.0,2327.0,2.15,Simulated based on NCRB patterns
+2023,West Bengal,Kidnapping,1350.0,1323.0,1.35,Simulated based on NCRB patterns
+2023,West Bengal,Cyber Crime,2149.0,2214.0,2.15,Simulated based on NCRB patterns
+2023,West Bengal,Cheating,4579.0,4541.0,4.58,Simulated based on NCRB patterns
+2023,West Bengal,Riots,487.0,547.0,0.49,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Theft,8767.0,9320.0,10.31,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Burglary,3298.0,3227.0,3.88,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Robbery,855.0,953.0,1.01,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Assault,3010.0,3358.0,3.54,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Murder,253.0,269.0,0.3,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Crime Against Women,1467.0,1631.0,1.73,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Kidnapping,1018.0,1056.0,1.2,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Cyber Crime,1798.0,1923.0,2.12,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Cheating,3444.0,3836.0,4.05,Simulated based on NCRB patterns
+2023,Madhya Pradesh,Riots,512.0,568.0,0.6,Simulated based on NCRB patterns
+2023,Kerala,Theft,6533.0,6747.0,18.67,Simulated based on NCRB patterns
+2023,Kerala,Burglary,2591.0,2575.0,7.4,Simulated based on NCRB patterns
+2023,Kerala,Robbery,441.0,486.0,1.26,Simulated based on NCRB patterns
+2023,Kerala,Assault,983.0,949.0,2.81,Simulated based on NCRB patterns
+2023,Kerala,Murder,104.0,99.0,0.3,Simulated based on NCRB patterns
+2023,Kerala,Crime Against Women,849.0,871.0,2.43,Simulated based on NCRB patterns
+2023,Kerala,Kidnapping,1011.0,1137.0,2.89,Simulated based on NCRB patterns
+2023,Kerala,Cyber Crime,1761.0,1707.0,5.03,Simulated based on NCRB patterns
+2023,Kerala,Cheating,1791.0,2040.0,5.12,Simulated based on NCRB patterns
+2023,Kerala,Riots,293.0,288.0,0.84,Simulated based on NCRB patterns
+2023,Delhi,Theft,5765.0,6617.0,28.82,Simulated based on NCRB patterns
+2023,Delhi,Burglary,1447.0,1485.0,2.5,Simulated based on NCRB patterns
+2023,Delhi,Robbery,713.0,735.0,3.56,Simulated based on NCRB patterns
+2023,Delhi,Assault,2243.0,2281.0,11.21,Simulated based on NCRB patterns
+2023,Delhi,Murder,230.0,233.0,1.15,Simulated based on NCRB patterns
+2023,Delhi,Crime Against Women,2345.0,2311.0,11.72,Simulated based on NCRB patterns
+2023,Delhi,Kidnapping,993.0,957.0,4.96,Simulated based on NCRB patterns
+2023,Delhi,Cyber Crime,1331.0,1528.0,6.66,Simulated based on NCRB patterns
+2023,Delhi,Cheating,2323.0,2397.0,11.62,Simulated based on NCRB patterns
+2023,Delhi,Riots,222.0,225.0,1.11,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Theft,8869.0,9962.0,16.13,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Burglary,2797.0,2889.0,5.09,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Robbery,455.0,444.0,0.83,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Assault,2533.0,2865.0,4.61,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Murder,171.0,176.0,0.31,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Crime Against Women,3337.0,3277.0,6.07,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Kidnapping,1052.0,1004.0,1.91,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Cyber Crime,1195.0,1197.0,2.17,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Cheating,3515.0,3682.0,6.39,Simulated based on NCRB patterns
+2023,Andhra Pradesh,Riots,546.0,584.0,2.5,Simulated based on NCRB patterns
+2023,Telangana,Theft,1627.5,3860.0,8.8,Simulated based on NCRB patterns
+2023,Telangana,Burglary,2229.0,2195.0,5.57,Simulated based on NCRB patterns
+2023,Telangana,Robbery,211.0,222.0,0.53,Simulated based on NCRB patterns
+2023,Telangana,Assault,2157.0,2420.0,5.39,Simulated based on NCRB patterns
+2023,Telangana,Murder,148.0,162.0,0.37,Simulated based on NCRB patterns
+2023,Telangana,Crime Against Women,2701.0,2711.0,6.75,Simulated based on NCRB patterns
+2023,Telangana,Kidnapping,1288.0,1333.0,3.22,Simulated based on NCRB patterns
+2023,Telangana,Cyber Crime,1849.0,1820.0,4.62,Simulated based on NCRB patterns
+2023,Telangana,Cheating,3629.0,3457.0,9.07,Simulated based on NCRB patterns
+2023,Telangana,Riots,1627.5,363.0,0.8,Simulated based on NCRB patterns
+2023,Bihar,Theft,16607.0,17978.0,13.29,Simulated based on NCRB patterns
+2023,Bihar,Burglary,2825.0,3090.0,2.26,Simulated based on NCRB patterns
+2023,Bihar,Robbery,950.0,951.0,0.76,Simulated based on NCRB patterns
+2023,Bihar,Assault,2597.0,2726.0,2.08,Simulated based on NCRB patterns
+2023,Bihar,Murder,234.0,241.0,0.19,Simulated based on NCRB patterns
+2023,Bihar,Crime Against Women,3895.0,4428.0,3.12,Simulated based on NCRB patterns
+2023,Bihar,Kidnapping,1128.0,1223.0,0.9,Simulated based on NCRB patterns
+2023,Bihar,Cyber Crime,2143.0,2252.0,1.71,Simulated based on NCRB patterns
+2023,Bihar,Cheating,3874.0,3994.0,3.1,Simulated based on NCRB patterns
+2023,Bihar,Riots,676.0,765.0,0.54,Simulated based on NCRB patterns
+2023,Odisha,Theft,5721.0,6529.0,12.71,Simulated based on NCRB patterns
+2023,Odisha,Burglary,2231.0,2336.0,4.96,Simulated based on NCRB patterns
+2023,Odisha,Robbery,518.0,523.0,1.15,Simulated based on NCRB patterns
+2023,Odisha,Assault,1535.0,1503.0,3.41,Simulated based on NCRB patterns
+2023,Odisha,Murder,144.0,155.0,0.32,Simulated based on NCRB patterns
+2023,Odisha,Crime Against Women,612.0,679.0,1.36,Simulated based on NCRB patterns
+2023,Odisha,Kidnapping,988.0,1087.0,2.2,Simulated based on NCRB patterns
+2023,Odisha,Cyber Crime,728.0,816.0,1.62,Simulated based on NCRB patterns
+2023,Odisha,Cheating,1542.0,1734.0,3.43,Simulated based on NCRB patterns
+2023,Odisha,Riots,402.0,420.0,0.89,Simulated based on NCRB patterns
+2023,Punjab,Theft,5957.0,5884.0,19.86,Simulated based on NCRB patterns
+2023,Punjab,Burglary,2518.0,2624.0,8.39,Simulated based on NCRB patterns
+2023,Punjab,Robbery,602.0,615.0,2.01,Simulated based on NCRB patterns
+2023,Punjab,Assault,1735.0,1789.0,5.78,Simulated based on NCRB patterns
+2023,Punjab,Murder,173.0,173.0,0.58,Simulated based on NCRB patterns
+2023,Punjab,Crime Against Women,2338.0,2583.0,2.5,Simulated based on NCRB patterns
+2023,Punjab,Kidnapping,725.0,742.0,2.42,Simulated based on NCRB patterns
+2023,Punjab,Cyber Crime,1064.0,1104.0,3.55,Simulated based on NCRB patterns
+2023,Punjab,Cheating,1963.0,2125.0,6.54,Simulated based on NCRB patterns
+2023,Punjab,Riots,269.0,297.0,0.9,Simulated based on NCRB patterns
+2024,Karnataka,Theft,6400.0,6408.0,9.14,Simulated based on NCRB patterns
+2024,Karnataka,Burglary,1302.0,1392.0,1.86,Simulated based on NCRB patterns
+2024,Karnataka,Robbery,591.0,585.0,2.5,Simulated based on NCRB patterns
+2024,Karnataka,Assault,1908.0,2161.0,2.73,Simulated based on NCRB patterns
+2024,Karnataka,Murder,212.0,219.0,0.3,Simulated based on NCRB patterns
+2024,Karnataka,Crime Against Women,2512.0,2574.0,3.59,Simulated based on NCRB patterns
+2024,Karnataka,Kidnapping,1271.0,1294.0,1.82,Simulated based on NCRB patterns
+2024,Karnataka,Cyber Crime,1481.0,1717.0,2.12,Simulated based on NCRB patterns
+2024,Karnataka,Cheating,3508.0,3671.0,5.01,Simulated based on NCRB patterns
+2024,Karnataka,Riots,437.0,462.0,0.62,Simulated based on NCRB patterns
+2024,Maharashtra,Theft,12449.0,11843.0,9.96,Simulated based on NCRB patterns
+2024,Maharashtra,Burglary,5314.0,1717.0,4.25,Simulated based on NCRB patterns
+2024,Maharashtra,Robbery,962.0,927.0,0.77,Simulated based on NCRB patterns
+2024,Maharashtra,Assault,2898.0,2995.0,2.32,Simulated based on NCRB patterns
+2024,Maharashtra,Murder,230.0,223.0,0.18,Simulated based on NCRB patterns
+2024,Maharashtra,Crime Against Women,3912.0,3949.0,3.13,Simulated based on NCRB patterns
+2024,Maharashtra,Kidnapping,1691.0,1648.0,1.35,Simulated based on NCRB patterns
+2024,Maharashtra,Cyber Crime,2368.0,2638.0,1.89,Simulated based on NCRB patterns
+2024,Maharashtra,Cheating,5839.0,1717.0,4.67,Simulated based on NCRB patterns
+2024,Maharashtra,Riots,678.0,748.0,0.54,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Theft,17271.0,17389.0,7.51,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Burglary,5632.0,5963.0,2.45,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Robbery,1325.0,1469.0,0.58,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Assault,3074.0,3256.0,1.34,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Murder,378.0,372.0,0.16,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Crime Against Women,4771.0,5260.0,2.07,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Kidnapping,1829.0,1967.0,0.8,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Cyber Crime,3739.0,4238.0,1.63,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Cheating,6448.0,6530.0,2.8,Simulated based on NCRB patterns
+2024,Uttar Pradesh,Riots,827.0,884.0,0.36,Simulated based on NCRB patterns
+2024,Tamil Nadu,Theft,8371.0,8454.0,11.16,Simulated based on NCRB patterns
+2024,Tamil Nadu,Burglary,2556.0,2613.0,3.41,Simulated based on NCRB patterns
+2024,Tamil Nadu,Robbery,641.0,623.0,0.85,Simulated based on NCRB patterns
+2024,Tamil Nadu,Assault,2382.0,2274.0,3.18,Simulated based on NCRB patterns
+2024,Tamil Nadu,Murder,153.0,157.0,0.2,Simulated based on NCRB patterns
+2024,Tamil Nadu,Crime Against Women,2965.0,1717.0,3.95,Simulated based on NCRB patterns
+2024,Tamil Nadu,Kidnapping,996.0,1130.0,1.33,Simulated based on NCRB patterns
+2024,Tamil Nadu,Cyber Crime,1526.0,1676.0,2.03,Simulated based on NCRB patterns
+2024,Tamil Nadu,Cheating,2557.0,2514.0,3.41,Simulated based on NCRB patterns
+2024,Tamil Nadu,Riots,495.0,545.0,0.66,Simulated based on NCRB patterns
+2024,Gujarat,Theft,10700.0,10271.0,15.29,Simulated based on NCRB patterns
+2024,Gujarat,Burglary,2901.0,3187.0,4.14,Simulated based on NCRB patterns
+2024,Gujarat,Robbery,650.0,681.0,0.93,Simulated based on NCRB patterns
+2024,Gujarat,Assault,2221.0,2448.0,3.17,Simulated based on NCRB patterns
+2024,Gujarat,Murder,180.0,199.0,0.26,Simulated based on NCRB patterns
+2024,Gujarat,Crime Against Women,2970.0,3299.0,4.24,Simulated based on NCRB patterns
+2024,Gujarat,Kidnapping,1365.0,1419.0,1.95,Simulated based on NCRB patterns
+2024,Gujarat,Cyber Crime,1296.0,1279.0,1.85,Simulated based on NCRB patterns
+2024,Gujarat,Cheating,4057.0,4245.0,5.8,Simulated based on NCRB patterns
+2024,Gujarat,Riots,355.0,405.0,0.51,Simulated based on NCRB patterns
+2024,Rajasthan,Theft,13311.0,13316.0,16.64,Simulated based on NCRB patterns
+2024,Rajasthan,Burglary,3140.0,2983.0,3.92,Simulated based on NCRB patterns
+2024,Rajasthan,Robbery,864.0,915.0,1.08,Simulated based on NCRB patterns
+2024,Rajasthan,Assault,2368.0,2595.0,2.96,Simulated based on NCRB patterns
+2024,Rajasthan,Murder,272.0,262.0,0.34,Simulated based on NCRB patterns
+2024,Rajasthan,Crime Against Women,1906.0,2121.0,2.38,Simulated based on NCRB patterns
+2024,Rajasthan,Kidnapping,987.0,1109.0,1.23,Simulated based on NCRB patterns
+2024,Rajasthan,Cyber Crime,2142.0,2112.0,2.68,Simulated based on NCRB patterns
+2024,Rajasthan,Cheating,5238.0,5181.0,6.55,Simulated based on NCRB patterns
+2024,Rajasthan,Riots,537.0,570.0,0.67,Simulated based on NCRB patterns
+2024,West Bengal,Theft,11298.0,11318.0,11.3,Simulated based on NCRB patterns
+2024,West Bengal,Burglary,3980.0,4022.0,3.98,Simulated based on NCRB patterns
+2024,West Bengal,Robbery,780.0,837.0,0.78,Simulated based on NCRB patterns
+2024,West Bengal,Assault,2023.0,2230.0,2.02,Simulated based on NCRB patterns
+2024,West Bengal,Murder,313.0,328.0,0.31,Simulated based on NCRB patterns
+2024,West Bengal,Crime Against Women,3982.0,3940.0,3.98,Simulated based on NCRB patterns
+2024,West Bengal,Kidnapping,1692.0,1755.0,1.69,Simulated based on NCRB patterns
+2024,West Bengal,Cyber Crime,1809.0,2056.0,1.81,Simulated based on NCRB patterns
+2024,West Bengal,Cheating,1627.5,2995.0,2.64,Simulated based on NCRB patterns
+2024,West Bengal,Riots,527.0,551.0,0.53,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Theft,7666.0,8023.0,9.02,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Burglary,3620.0,4045.0,4.26,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Robbery,632.0,605.0,0.74,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Assault,2429.0,2329.0,2.86,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Murder,210.0,218.0,0.25,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Crime Against Women,2811.0,2847.0,3.31,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Kidnapping,1529.0,1539.0,1.8,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Cyber Crime,2250.0,2478.0,2.65,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Cheating,3883.0,4397.0,4.57,Simulated based on NCRB patterns
+2024,Madhya Pradesh,Riots,451.0,459.0,0.53,Simulated based on NCRB patterns
+2024,Kerala,Theft,5391.0,5771.0,15.4,Simulated based on NCRB patterns
+2024,Kerala,Burglary,1995.0,2124.0,5.7,Simulated based on NCRB patterns
+2024,Kerala,Robbery,564.0,608.0,1.61,Simulated based on NCRB patterns
+2024,Kerala,Assault,1153.0,1166.0,3.29,Simulated based on NCRB patterns
+2024,Kerala,Murder,72.0,71.0,0.21,Simulated based on NCRB patterns
+2024,Kerala,Crime Against Women,2119.0,2274.0,6.05,Simulated based on NCRB patterns
+2024,Kerala,Kidnapping,542.0,536.0,1.55,Simulated based on NCRB patterns
+2024,Kerala,Cyber Crime,935.0,892.0,2.67,Simulated based on NCRB patterns
+2024,Kerala,Cheating,2744.0,2819.0,7.84,Simulated based on NCRB patterns
+2024,Kerala,Riots,287.0,315.0,0.82,Simulated based on NCRB patterns
+2024,Delhi,Theft,6973.0,7087.0,34.87,Simulated based on NCRB patterns
+2024,Delhi,Burglary,2388.0,2366.0,11.94,Simulated based on NCRB patterns
+2024,Delhi,Robbery,314.0,317.0,1.57,Simulated based on NCRB patterns
+2024,Delhi,Assault,1269.0,1453.0,6.34,Simulated based on NCRB patterns
+2024,Delhi,Murder,152.0,173.0,0.76,Simulated based on NCRB patterns
+2024,Delhi,Crime Against Women,2107.0,2167.0,10.54,Simulated based on NCRB patterns
+2024,Delhi,Kidnapping,755.0,742.0,3.78,Simulated based on NCRB patterns
+2024,Delhi,Cyber Crime,641.0,683.0,3.21,Simulated based on NCRB patterns
+2024,Delhi,Cheating,2039.0,2222.0,2.5,Simulated based on NCRB patterns
+2024,Delhi,Riots,539.0,586.0,2.7,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Theft,7888.0,8285.0,14.34,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Burglary,2711.0,3008.0,4.93,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Robbery,658.0,716.0,1.2,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Assault,1757.0,1693.0,3.19,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Murder,203.0,215.0,0.37,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Crime Against Women,1937.0,1952.0,3.52,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Kidnapping,833.0,840.0,1.51,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Cyber Crime,1407.0,1383.0,2.56,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Cheating,2993.0,2950.0,5.44,Simulated based on NCRB patterns
+2024,Andhra Pradesh,Riots,430.0,493.0,0.78,Simulated based on NCRB patterns
+2024,Telangana,Theft,1627.5,5275.0,13.77,Simulated based on NCRB patterns
+2024,Telangana,Burglary,1884.0,1966.0,4.71,Simulated based on NCRB patterns
+2024,Telangana,Robbery,599.0,620.0,1.5,Simulated based on NCRB patterns
+2024,Telangana,Assault,1738.0,1959.0,4.34,Simulated based on NCRB patterns
+2024,Telangana,Murder,50.0,50.0,0.12,Simulated based on NCRB patterns
+2024,Telangana,Crime Against Women,2294.0,2308.0,5.73,Simulated based on NCRB patterns
+2024,Telangana,Kidnapping,834.0,806.0,2.08,Simulated based on NCRB patterns
+2024,Telangana,Cyber Crime,1115.0,1116.0,2.79,Simulated based on NCRB patterns
+2024,Telangana,Cheating,1627.5,3733.0,8.24,Simulated based on NCRB patterns
+2024,Telangana,Riots,174.0,168.0,0.43,Simulated based on NCRB patterns
+2024,Bihar,Theft,15713.0,17231.0,12.57,Simulated based on NCRB patterns
+2024,Bihar,Burglary,3448.0,3643.0,2.76,Simulated based on NCRB patterns
+2024,Bihar,Robbery,899.0,962.0,0.72,Simulated based on NCRB patterns
+2024,Bihar,Assault,3230.0,3401.0,2.58,Simulated based on NCRB patterns
+2024,Bihar,Murder,242.0,248.0,0.19,Simulated based on NCRB patterns
+2024,Bihar,Crime Against Women,3577.0,3744.0,2.86,Simulated based on NCRB patterns
+2024,Bihar,Kidnapping,1217.0,1210.0,2.5,Simulated based on NCRB patterns
+2024,Bihar,Cyber Crime,2512.0,2712.0,2.01,Simulated based on NCRB patterns
+2024,Bihar,Cheating,5306.0,5188.0,4.24,Simulated based on NCRB patterns
+2024,Bihar,Riots,621.0,679.0,0.5,Simulated based on NCRB patterns
+2024,Odisha,Theft,8395.0,8384.0,18.66,Simulated based on NCRB patterns
+2024,Odisha,Burglary,1820.0,1855.0,4.04,Simulated based on NCRB patterns
+2024,Odisha,Robbery,523.0,568.0,1.16,Simulated based on NCRB patterns
+2024,Odisha,Assault,542.0,520.0,1.2,Simulated based on NCRB patterns
+2024,Odisha,Murder,53.0,52.0,0.12,Simulated based on NCRB patterns
+2024,Odisha,Crime Against Women,1704.0,1770.0,3.79,Simulated based on NCRB patterns
+2024,Odisha,Kidnapping,980.0,1050.0,2.18,Simulated based on NCRB patterns
+2024,Odisha,Cyber Crime,1564.0,1672.0,3.48,Simulated based on NCRB patterns
+2024,Odisha,Cheating,1286.0,1256.0,2.86,Simulated based on NCRB patterns
+2024,Odisha,Riots,299.0,304.0,0.66,Simulated based on NCRB patterns
+2024,Punjab,Theft,3630.0,3603.0,12.1,Simulated based on NCRB patterns
+2024,Punjab,Burglary,1254.0,1283.0,4.18,Simulated based on NCRB patterns
+2024,Punjab,Robbery,325.0,313.0,1.08,Simulated based on NCRB patterns
+2024,Punjab,Assault,1589.0,1756.0,5.3,Simulated based on NCRB patterns
+2024,Punjab,Murder,75.0,1717.0,0.25,Simulated based on NCRB patterns
+2024,Punjab,Crime Against Women,2160.0,2194.0,7.2,Simulated based on NCRB patterns
+2024,Punjab,Kidnapping,496.0,515.0,1.65,Simulated based on NCRB patterns
+2024,Punjab,Cyber Crime,1387.0,1380.0,4.62,Simulated based on NCRB patterns
+2024,Punjab,Cheating,2454.0,2610.0,8.18,Simulated based on NCRB patterns
+2024,Punjab,Riots,215.0,229.0,0.72,Simulated based on NCRB patterns
